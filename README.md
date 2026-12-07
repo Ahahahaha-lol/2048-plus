@@ -25,8 +25,9 @@
 
 Или вручную:
 
-    g++ -std=c++17 -O2 src/*.cpp -o game
-    ./game
+  g++ -std=c++17 -O2 board.cpp ui.cpp ai.cpp save.cpp mainnnnnn.cpp -o game
+./game
+
 
 ## Управление
 
